@@ -1,6 +1,6 @@
 {
 	"name": "proxicast-ezoutlet5",
-	"version": "1.0.2",
+	"version": "1.0.3",
 	"main": "index.js",
 	"type": "module",
 	"scripts": {
