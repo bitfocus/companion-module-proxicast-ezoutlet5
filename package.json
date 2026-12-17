@@ -1,6 +1,6 @@
 {
 	"name": "proxicast-ezoutlet5",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"main": "index.js",
 	"type": "module",
 	"scripts": {
@@ -12,7 +12,7 @@
 	},
 	"license": "MIT",
 	"dependencies": {
-		"@companion-module/base": "~1.4.3",
+		"@companion-module/base": "~1.14.1",
 		"fast-xml-parser": "^4.5.5",
 		"got": "^12.5.3",
 		"xml2js": "^0.5.0"
@@ -20,5 +20,10 @@
 	"devDependencies": {
 		"@companion-module/tools": "^2.8.0"
 	},
-	"prettier": "@companion-module/tools/.prettierrc.json"
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"engines": {
+		"node": "^22.20",
+		"yarn": "^4"
+	},
+	"packageManager": "yarn@4.12.0"
 }
