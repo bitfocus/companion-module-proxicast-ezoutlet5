@@ -15,12 +15,17 @@
 	],
 	"legacyIds": [],
 	"runtime": {
-		"type": "node18",
+		"type": "node22",
 		"api": "nodejs-ipc",
 		"apiVersion": "0.0.0",
 		"entrypoint": "../index.js"
 	},
 	"manufacturer": "Proxicast",
-	"products": ["EZOutlet5"],
-	"keywords": ["EZOutlet", "Proxicast"]
+	"products": [
+		"EZOutlet5"
+	],
+	"keywords": [
+		"EZOutlet",
+		"Proxicast"
+	]
 }
